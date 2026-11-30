@@ -115,7 +115,3 @@ VCLabS is built around a few simple ideas:
 - [ ] Add hotspots or labels to identify apparatus inside the viewer
 - [ ] Add short descriptions for each room
 - [ ] Improve loading performance for large models
-
-<!-- Edit or remove to match your plans. -->
-
-## Credits
