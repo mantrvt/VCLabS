@@ -30,11 +30,11 @@ This repository hosts the **interactive web showcase** of VCLabS: a browser-base
 
 🔗 **[Open the showcase](#)** <!-- TODO: replace # with your deployed URL -->
 
-<!-- Optional: add a screenshot or GIF of the viewer here
+
 <p align="center">
-  <img src="./public/images/showcase-preview.png" alt="VCLabS showcase preview" width="800">
+  <img src="./public/images/Eksperimen-2026-11-30 224804.png.png" alt="VCLabS showcase preview" width="800">
 </p>
--->
+
 
 ## The Five Spaces
 
