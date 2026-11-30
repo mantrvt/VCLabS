@@ -122,7 +122,3 @@ VCLabS is built around a few simple ideas:
 
 - **3D modelling:** Shapr3D
 - **Created by:** <!-- your name / team -->
-
-## License
-
-<!-- Add your license here, e.g. MIT. -->
