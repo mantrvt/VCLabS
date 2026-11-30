@@ -119,6 +119,3 @@ VCLabS is built around a few simple ideas:
 <!-- Edit or remove to match your plans. -->
 
 ## Credits
-
-- **3D modelling:** Shapr3D
-- **Created by:** <!-- your name / team -->
