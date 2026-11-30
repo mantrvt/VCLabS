@@ -32,7 +32,7 @@ This repository hosts the **interactive web showcase** of VCLabS: a browser-base
 
 
 <p align="center">
-  <img src="./public/images/Eksperimen-2026-11-30 224804.png.png" alt="VCLabS showcase preview" width="800">
+  <img src="./public/images/Eksperimen-2026-11-30 224804.png" alt="VCLabS showcase preview" width="800">
 </p>
 
 
