@@ -28,7 +28,7 @@ This repository hosts the **interactive web showcase** of VCLabS: a browser-base
 
 ## Live Demo
 
-🔗 **[Open the showcase](#)** <!-- TODO: replace # with your deployed URL -->
+🔗 **[Open the showcase](#)**
 
 
 <p align="center">
@@ -63,27 +63,9 @@ This repository hosts the **interactive web showcase** of VCLabS: a browser-base
 | Pan | Right-click + drag | Two-finger drag |
 | Fullscreen | Fullscreen button in the viewer | Fullscreen button in the viewer |
 
-<!-- Adjust the controls above if your viewer maps them differently. -->
 
 ## Getting Started
 
-To run the showcase locally:
-
-```bash
-# 1. Clone the repository
-git clone <your-repository-url>
-cd <repository-folder>
-
-# 2. Install dependencies
-npm install
-
-# 3. Start the development server
-npm run dev
-```
-
-Then open the local address shown in your terminal.
-
-<!-- Adjust the commands above to match your project's actual setup. -->
 
 ## Project Structure
 
