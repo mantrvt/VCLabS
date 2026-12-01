@@ -78,7 +78,6 @@ This repository hosts the **interactive web showcase** of VCLabS: a browser-base
 └── README.md
 ```
 
-<!-- Update to reflect your real folder layout. -->
 
 ## About the Models
 
@@ -91,9 +90,3 @@ VCLabS is built around a few simple ideas:
 - **Familiarity first** — students meet the lab and its equipment in a low-pressure virtual setting
 - **Learn by exploring** — discovery replaces memorisation
 - **Reinforce with practice** — quizzes check understanding after exploration
-
-## Roadmap
-
-- [ ] Add hotspots or labels to identify apparatus inside the viewer
-- [ ] Add short descriptions for each room
-- [ ] Improve loading performance for large models
